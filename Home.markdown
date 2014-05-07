@@ -1,4 +1,4 @@
-## Welcome to the Mail Plugin Manager toolset wiki!
+## Welcome to the Mail Plugin Manager toolset!
 
 Mail plugin developers have specific challenges when creating a product and we all share some similar tasks that we ought to handle similarly, in order to ensure that our customers all understand the issues and can deal with those as easily as possible. These include ensuring that their plugins are up-to-date, working around Mail's sandbox, getting crash reports and proper installation of the plugin.
 
@@ -21,7 +21,7 @@ The Mail Plugin Manager toolset helps to standardize these tasks and give the us
 
 The features provided are separated into 3 separate applications, a user facing app and a faceless app that always work together and the separate installer. In truth the faceless app (MailPluginTool), is not truly faceless as it does interact with the user, but it is a `NSUIElement = 1` application.
 
-The MailPluginTool application is be embedded inside of the Mail Plugin Manager application. When plugins call it this will be done using a file-based mechanism in order to be compatible with the sandbox [defined below](#commands). A .h file will be available with **macros** defined for the calls to the MailPluginTool. It's done this way in order to avoid namespace conflicts between plugins using this code. [A List](#macros) is provided in these docs so you can see what you can do.
+The MailPluginTool application is be embedded inside of the Mail Plugin Manager application. When plugins call it this will be done using a file-based mechanism in order to be compatible with the sandbox. A .h file will be available with **macros** defined for the calls to the MailPluginTool. It's done this way in order to avoid namespace conflicts between plugins using this code. [A List](macros-link) is provided in these docs so you can see what you can do.
 
 The Installer comes as a pre-built application that your build process will need to modify and resign, but there are scripts available to help you construct your complete installer.
 
@@ -57,27 +57,12 @@ This interface is for the user to interact with and is the default mode when the
 
 Thanks to Fabian Jäger from [Chungwasoft](chungwasoft) for his contributions to Version 2.0.
 
-© 2011-2014 Little Known Software, Inc.
-
----
-
-### License
-
-The Mail Plugin Manager has a very particular license. The code is not being made available as open source (though if you would like to contribute to the code, please contact me at scott@littleknownsoftware.com), but the executables *are* being made freely available for developers to use, with the following single condition:
-
-* You may not resign the Mail Plugin Manager or MailPluginTool applications for any reason
-
-The reason for this is complex, but one thing is sure, the app will terminate if the signature is not the original. The reason for this restriction is to avoid confusion for the end user. Since the application is a Developer ID signed application, if it is resigned with a different ID, then the updates will not work properly and the effectiveness of the app will be diminished tremendously. Thus to simply avoid these kinds of issues, the code has not been made available and the application validates that it is signed with a Developer ID from Little Known Software, Inc.
-
-To be clear, this restriction does not apply to the Installer, in fact for it to work best for your installation, you should resign that application with your Developer ID.
-
-Beyond this restriction, you are free to use the executables and their package contents and distribute it with your plugins as needed.
-
 <!-- links -->
 [chungwasoft]: http://chungwasoft.com
 [mpm-link]: http://github.com/lksoft/MailPluginManager/wiki/Manager
 [mpt-link]: http://github.com/lksoft/MailPluginManager/wiki/MailPluginTool
 [installer-link]: http://github.com/lksoft/MailPluginManager/wiki/Installer
+[macros-link]: http://github.com/lksoft/MailPluginManager/wiki/MailPluginTool#macros
 
 <!-- images -->
 [manager-window]: http://media.lksw.eu/mpm/Mail_Plugin_Manager.png

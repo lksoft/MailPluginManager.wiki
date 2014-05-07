@@ -1,6 +1,6 @@
 ## Welcome to the Mail Plugin Manager toolset!
 
-![Mail Plugin Manager Icon][manager-icon]
+<img src="http://github.com/lksoft/MailPluginManager/raw/master/Images/ManagerIcon.png" alt="Mail Plugin Manager Icon" style="width:192px;height:192px;margin-left:25px;"/>
 
 Mail plugin developers have specific challenges when creating a product and we all share some similar tasks that we ought to handle similarly, in order to ensure that our customers all understand the issues and can deal with those as easily as possible. These include ensuring that their plugins are up-to-date, working around Mail's sandbox, getting crash reports and proper installation of the plugin.
 
@@ -68,6 +68,4 @@ Thanks to Fabian Jäger from [Chungwasoft](chungwasoft) for his contributions to
 
 <!-- images -->
 [manager-window]: http://media.lksw.eu/mpm/Mail_Plugin_Manager.png
-[manager-icon]: http://github.com/lksoft/MailPluginManager/raw/master/Images/ManagerIcon.png
-
 

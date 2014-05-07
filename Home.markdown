@@ -6,6 +6,8 @@ Mail plugin developers have specific challenges when creating a product and we a
 
 The Mail Plugin Manager toolset helps to standardize these tasks and give the user some control over the plugin environment, while allowing the developer to focus on writing the product that they need.
 
+---
+
 ### Main Features
 
 * Mail Plugin Manager (for users)

@@ -2,6 +2,8 @@
 
 The Plugin Installer is a shell application that you can use to create an installer tailored specifically at Mail plugins, but that allows you to customize the process to your needs.
 
+---
+
 ### Why use this installer?
 
 1. Provides a pre-built package to correctly install Mail plugins and other requirements that may be needed.

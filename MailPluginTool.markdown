@@ -1,32 +1,10 @@
 ## MailPluginTool
 
-### Why use this?
+A helper for quick integration of Sparkle updates, crash report collecting and uninstallation for your plugin among other things.
 
-1. This tool allows you to easily integrate Sparkle, which isn't difficult in and of itself, but for plugins it can be a problem, when other plugins also include Sparkle. This way you don't have to maintain an additional application to avoid those problems.
-2. It gives you some tools to preemptively deal with Mail upgrades and UUID issues.
-3. It provides debugging tools for your user, i.e. system info collection and crash reports.
-4. It gives the user an easy way to manage the plugin.
-5. It provides a simplified installer and uninstaller, again without you having to maintain another separate application. The installer also supports migration of preferences into the sandbox.
-6. It allows for the installation of plugins that have been made known to it as a way for promotion of a product.
+---
 
 ### Main Features
-
-* Installation
-* Uninstallation
-* Plugin Manager (for users)
-* Automatic Updates (without having to add a framework to your plugin)
-* Sends crash reports back to developer
-* Checks for compatibility of plugins at boot time (i.e. after an install)
-* Determine relevant information about the user's system (Mail, Message, etc.)
-* Allow the loading/unloading of a LaunchAgent
-* Keep updated list of OS versions, including future versions, that are accessible to plugins
-* Preference migration into OS X sandbox for Mail.
-* Ensures that Mail has been launched at least once to ensure that all the directories and such are there.
-* Display list of plugins available on the internet that can be installed.
-
-All interactions with MPT are done using a file-based mechanism and the Tool is run as a LaunchAgent.
-
-It has the following main features:
 
 1. Uninstallation (by plugin demand)
 2. Automatic update checking (by plugin demand)
@@ -34,6 +12,11 @@ It has the following main features:
 4. Check all plugins for compatibility/updates at boot time
 5. Get relevant System information (by plugin request)
 6. Get list of *past & future* compatibility information (by plugin request)
+7. Checks for compatibility of plugins at boot time (i.e. after an install)
+
+All interactions with MPT are done using a file-based mechanism and the Tool is run as a LaunchAgent.
+
+---
 
 #### Uninstallation
 

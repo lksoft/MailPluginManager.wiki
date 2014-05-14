@@ -59,9 +59,9 @@ This is a start. A lot of work needs to be done to make this really good, but th
 <a name="infoplistkeys"></a>
 ### Info.plist Keys
 
-To make your plugin work optimally with Mail Plugin Manager and the [MailpluginTool](mpt), you should add some specific values to your info.plist. These will determine where to send crash reports, how to handle uninstalls and other features. Below is a list of the keys and a description of what they do.
+To make your plugin work optimally with Mail Plugin Manager and the [MailpluginTool](MailPluginTool), you should add some specific values to your info.plist. These will determine where to send crash reports, how to handle uninstalls and other features. Below is a list of the keys and a description of what they do.
 
-Required to use the [Send Crash Reports](crash-reports) feature, see that link for the format of the report:
+Required to use the [Send Crash Reports](MailPluginTool#crash-reports) feature, see that link for the format of the report:
 
 		MPCCrashReportURL		URL to your web service to accept crash reports
 		
@@ -89,11 +89,8 @@ The following values are used by the apps whenever a plugin is displayed to show
 Thanks to Fabian Jäger from [Chungwasoft](chungwasoft) for his contributions to Version 2.0.
 
 
-
 <!-- links -->
 [chungwasoft]: http://chungwasoft.com
-[mpt]: MailPluginTool
-[crash-reports]: MailPluginTool#crash-reports
 
 <!-- images -->
 [manager-window]: http://media.lksw.eu/mpm/Mail_Plugin_Manager.png

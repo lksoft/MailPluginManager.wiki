@@ -2,7 +2,7 @@
 
 A helper for quick integration of Sparkle updates, crash report collecting and uninstallation for your plugin among other things.
 
-The MailPluginTool is not a stand alone product. It is included inside the [Mail Plugin Manager](mpm) that you should ship your application with if you want to use this functionality. The two applications work together to provide a solution to keep your plugin up-to-date as seamlessly as possible for both you and your customers. 
+The MailPluginTool is not a stand alone product. It is included inside the [Mail Plugin Manager](Manager) that you should ship your application with if you want to use this functionality. The two applications work together to provide a solution to keep your plugin up-to-date as seamlessly as possible for both you and your customers. 
 
 ---
 
@@ -35,7 +35,7 @@ You can add additional sparkle key/value pairs to the Sparkle check as well if y
 
 Look for any crash reports for the plugin (whose path will have been passed in) and if found send these back to the developer, targeting some type of web service. It will send reports for both Mail and your particular plugin - up to the last 10 reports.
 
-You will obviously need to setup a web service to accept the input from this and add that URL to the `Info.plist` file of your plugin. See the [Info.plist Keys](infoplistkeys) section about this.
+You will obviously need to setup a web service to accept the input from this and add that URL to the `Info.plist` file of your plugin. See the [Info.plist Keys](#infoplistkeys) section about this.
 
 The data is sent in a JSON package that contains the crash reports plus information about the version of Mail.app, Message.Framework, Mac OS X and the machine itself, plus a list of Mail plugins (both active and disabled).
 
@@ -230,6 +230,3 @@ The following values are used by the apps whenever a plugin is displayed to show
 [crash-script-link]: https://github.com/lksoft/MailPluginManager/raw/master/Remote/MPTCrashScripts.zip
 [json-php]: http://bg.php.net/manual/en/book.json.php
 [launchd]: http://developer.apple.com/library/mac/#documentation/Darwin/Reference/ManPages/man5/launchd.plist.5.html#//apple_ref/doc/man/5/launchd.plist
-
-[mpm]: Manager
-[infoplistkeys]: Manager#infoplistkeys

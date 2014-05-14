@@ -34,7 +34,7 @@ Here are images of a dummy installation:
 
 Similarly a file package format has been defined (with an extension of `mpremove`) for an uninstall, so the user can double-click something to start an uninstall. It has an almost identical feature set to the uninstall and uses the same format for the manifest file ([see below](#manifest)). This allows you to provide a package which the user can double-click to uninstall the plugin as well.
 
-There is the ability to trigger an uninstall directly from your plugin as well if you want to have a button in your prefs to uninstall ([see tool](#tool)).
+There is the ability to trigger an uninstall directly from your plugin as well if you want to have a button in your prefs to uninstall.
 
 <a name="manifest"></a>
 ### Manifest File Format

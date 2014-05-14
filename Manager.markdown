@@ -59,7 +59,7 @@ This is a start. A lot of work needs to be done to make this really good, but th
 <a name="infoplistkeys"></a>
 ### Info.plist Keys
 
-To make your plugin work optimally with Mail Plugin Manager and the [MailpluginTool](MailPluginTool), you should add some specific values to your info.plist. These will determine where to send crash reports, how to handle uninstalls and other features. Below is a list of the keys and a description of what they do.
+To make your plugin work optimally with Mail Plugin Manager and the [MailPluginTool](MailPluginTool), you should add some specific values to your info.plist. These will determine where to send crash reports, how to handle uninstalls and other features. Below is a list of the keys and a description of what they do.
 
 Required to use the [Send Crash Reports](MailPluginTool#crash-reports) feature, see that link for the format of the report:
 

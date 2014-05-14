@@ -27,16 +27,41 @@ The user can enable/disable, remove, update and change the domain of the plugin 
 <a name="sparkle-keys"></a>
 ### Sparkle Feed Keys
 
-<span style="font-size:2.0em;color:red;">NEEDS WORK!</span>
+One of the advantages that Mail Plugin Manager provides is that there is a tab that can act somewhat like a store front. It doesn't allow for any purchasing handling or anything like that, but it does allow for users of the Manager to discover other plugins that they might find useful or interesting and to install them, or visit the website.
+
+Your plugin can be included in this "store" simply by adding some extra data to a Sparkle feed and then send your Sparkle feed URL to us to be included in the store.
+
+Add a section to your feed like this:
+
+		<mpm>
+			<key>value</key>
+		</mpm>
+		
+where you have multiple `keys` and `values` using the following list (keys on left, value types on right):
+
+		CFBundleIdentifier			<string>
+		CFBundleName				<string>
+		MPCCompanyName				<string>
+		MPCProductDescription		<string>
+		MPCCompanyURL				<url>
+		MPCProductURL				<url>
+		MPCProductIconFileURL		<url>
+		MPCProductDirectInstall		<true|false>
+		
+The first three and the URLs should be obvious. The `MPCProductDescription` will be displayed next to your plugin's icon in two lines of visible text, so keep the description short and to the point.
+
+If your plugin can be installed directly from the URL in the feed, without needing to have other things installed, then you can set this to yes and it will allow the user to click a button to install your plugin.
+
+This is a start. A lot of work needs to be done to make this really good, but this is where we currently are. Some future values that we want to add and have Mail Plugin Manager display them well are: Price, Store Link, Trial Terms, separate installation feed URL & Support Link.
 
 ---
 
 <a name="infoplistkeys"></a>
 ### Info.plist Keys
 
-To make your plugin work optimally with MPM and MPT, you should add some specific values to your info.plist. These will determine where to send crash reports, how to handle uninstalls and other features. Below is a list of the keys and a description of what they do.
+To make your plugin work optimally with Mail Plugin Manager and the [MailpluginTool](mpt), you should add some specific values to your info.plist. These will determine where to send crash reports, how to handle uninstalls and other features. Below is a list of the keys and a description of what they do.
 
-Required to use the [Send Crash Reports](#crash-reports) feature, see that link for the format of the report:
+Required to use the [Send Crash Reports](crash-reports) feature, see that link for the format of the report:
 
 		MPCCrashReportURL		URL to your web service to accept crash reports
 		
@@ -52,7 +77,7 @@ The `MPCPluginUsesMailPluginManager` key identifies your plugin as one that is a
 
 The `MPCSupplementalSparkleFeedParameters` key allows you to add an array of other keys within your `info.plist` file that are to be sent as Sparkle feed parameters for the anonymous data.
 
-The following values are used by the apps whenever a plugin is displayed to show the company name, URL and product URL. All of them are optional, but make the presentation nicer. There is a companies.plist file which I try to update with the company name and url based on the reverse domain name of the bundle id, but these values will **always** override that information.
+The following values are used by the apps whenever a plugin is displayed to show the company name, URL and product URL. All of them are optional, but make the presentation nicer. There is a companies.plist file which I try to update with the company name and url based on the reverse domain name of the bundle id, but these values will **always** override that information. They will also override the values that may have come from the Sparkle feed mentioned above.
 		
 		MPCCompanyName			Company name for display
 		MPCCompanyURL			Company URL to link to in Apps
@@ -67,6 +92,8 @@ Thanks to Fabian Jäger from [Chungwasoft](chungwasoft) for his contributions to
 
 <!-- links -->
 [chungwasoft]: http://chungwasoft.com
+[mpt]: MailPluginTool
+[crash-reports]: MailPluginTool#crash-reports
 
 <!-- images -->
 [manager-window]: http://media.lksw.eu/mpm/Mail_Plugin_Manager.png

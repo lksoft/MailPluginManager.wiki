@@ -41,18 +41,27 @@ where you have multiple `keys` and `values` using the following list (keys on le
 
 		CFBundleIdentifier			<string>
 		CFBundleName				<string>
-		MPCCompanyName				<string>
-		MPCProductDescription		<string>
 		MPCCompanyURL				<url>
 		MPCProductURL				<url>
 		MPCProductIconFileURL		<url>
+		MPCProductStoreURL			<string>
+		MPCProductSupportURL		<string>
+		MPCCompanyName				<string>
+		MPCProductDescription		<string>
 		MPCProductDirectInstall		<true|false>
+		MPCProductPrice				<string>
 		
-The first three and the URLs should be obvious. The `MPCProductDescription` will be displayed next to your plugin's icon in two lines of visible text, so keep the description short and to the point.
+The first two and the URLs should be obvious.
 
-If your plugin can be installed directly from the URL in the feed, without needing to have other things installed, then you can set this to yes and it will allow the user to click a button to install your plugin.
+The `MPCCompanyName` will be displayed with a link to go to your site in the `MPCCompanyURL`. The `MPCProductDescription` will be displayed next to your plugin's icon in two lines of visible text, so keep the description short and to the point.
 
-This is a start. A lot of work needs to be done to make this really good, but this is where we currently are. Some future values that we want to add and have Mail Plugin Manager display them well are: Price, Store Link, Trial Terms, separate installation feed URL & Support Link.
+If your plugin can be installed directly from the URL in the feed, without needing to have other things installed, then you can set `MPCProductDirectInstall` to `true` and it will allow the user to click a button to install your plugin. **If the value of this is not `true`** then the “Install” button will change to “Download” and the `MPCProductURL` will be used to download the product installer using `NSWorkspace`.
+
+You can display the price of your plugin in the information by including it in the `MPCProductPrice` field. The price will have store URL (`MPCProductStoreURL`) as it's action.
+
+Currently the `MPCProductSupportURL` is not actually used, but will at sometime in the future be added to a button to open the support forum.
+
+This is a start. Some future values that we might want to add and have Mail Plugin Manager display them might be: Trial Terms & separate installation feed URL for example.
 
 ---
 
